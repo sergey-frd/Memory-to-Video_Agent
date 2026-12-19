@@ -516,6 +516,13 @@ def _readme_markdown(snapshot: dict[str, object], manifest_relpaths: list[str]) 
         f"- Test files: `{counts['test_files']}`",
         f"- Entry points: `{counts['entry_points']}`",
         "",
+        "## New task or new hero",
+        "",
+        "Start with the [single end-to-end film guide (RU)](docs/VIDEO_WORKFLOW_FINAL_RU.md).",
+        "It contains the complete procedure, checks, Adobe handoff and closeout in one place.",
+        "Existing edits, supplied derivatives, ART, image-to-video, SHORT, effects and exports are selectable options inside that guide.",
+        "Older workflow pages are optional reference material, not required follow-up reading.",
+        "",
         "## Install this release",
         "",
         "Choose one repository: `img-style-ag_1` for the private desktop code, or this public distribution. They are not dependencies of each other.",
@@ -540,7 +547,7 @@ def _readme_markdown(snapshot: dict[str, object], manifest_relpaths: list[str]) 
     lines.extend(
         [
             "",
-        "## Published Documents",
+        "## Other Published Documents (reference)",
         "",
         ]
     )

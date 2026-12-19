@@ -2,7 +2,7 @@
 
 This document is generated from the source project and is intended for the external project-information repository.
 
-- Generated at: `2026-12-19T13:38:27+02:00`
+- Generated at: `2026-12-19T14:22:16+02:00`
 - Source project: `img-style-ag_1`
 
 ## Snapshot

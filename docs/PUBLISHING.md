@@ -1,5 +1,12 @@
 # Publishing Workflow
 
+## Release 2026.12.19.02
+
+Consolidates the complete new-task/new-hero procedure into the single film guide.
+Input variants and creative stages are selectable options inside it. Entry pages
+and agent routing use that guide; older pages remain reference material. Production
+executors and existing media/projects are unchanged by this documentation release.
+
 ## Release 2026.12.19.01
 
 Includes workflow 2611, derivative provenance and effect-reference lessons,

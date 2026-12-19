@@ -4,14 +4,21 @@ Living project information for the source workspace `img-style-ag_1`.
 
 This repository is intended to store the current architecture, guides, change-impact rules, and machine-readable project status exported from the working project.
 
-- Publication version: `2026.12.19.01`
-- Git tag: `v2026.12.19.01`
+- Publication version: `2026.12.19.02`
+- Git tag: `v2026.12.19.02`
 - Canonical version files: repository root `VERSION`, `data/project_snapshot.json`, and `source/VERSION`
-- Last synchronized: `2026-12-19T13:38:27+02:00`
+- Last synchronized: `2026-12-19T14:22:16+02:00`
 - Source project: `img-style-ag_1`
 - Python files: `299`
 - Test files: `89`
 - Entry points: `49`
+
+## New task or new hero
+
+Start with the [single end-to-end film guide (RU)](docs/VIDEO_WORKFLOW_FINAL_RU.md).
+It contains the complete procedure, checks, Adobe handoff and closeout in one place.
+Existing edits, supplied derivatives, ART, image-to-video, SHORT, effects and exports are selectable options inside that guide.
+Older workflow pages are optional reference material, not required follow-up reading.
 
 ## Install this release
 
@@ -19,7 +26,7 @@ Choose one repository: `img-style-ag_1` for the private desktop code, or this pu
 For this public clone, select the release tag, then run the installer from `source/` (Windows AMD64, Python 3.14.2):
 
 ```powershell
-git switch --detach v2026.12.19.01
+git switch --detach v2026.12.19.02
 cd source
 .\install_project.bat
 .\run_verify_installation.bat --require-tag
@@ -293,7 +300,7 @@ Premiere, plugins, media, API keys and browser logins are installed/transferred 
 - `source/video_prompt_story_config_sveta_fun.json`
 - `source/video_prompt_story_config_sveta_lyrical.json`
 
-## Published Documents
+## Other Published Documents (reference)
 
 - `docs/BATCH_RUN_HISTORY.md`
 - `docs/CHANGE_IMPACT.md`

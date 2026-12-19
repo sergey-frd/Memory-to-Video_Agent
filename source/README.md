@@ -1,12 +1,10 @@
-> Family video architecture (2026-09-28): [canonical AUTO / RESUME workflow](docs/VIDEO_WORKFLOW_FINAL_RU.md), launcher `scripts/run_all.bat`. WIDE → FULL → independent MAIN and SHORT. Earlier compact-first / FULL–MINIMAL descriptions below are historical for family tasks.
-
 # img-style-ag_1
 
-Current ART and photo-video authorization, editable motion and expressive transition rules: [workflow sections 0.4, 3, 9 and 10](docs/VIDEO_WORKFLOW_FINAL_RU.md). These rules apply to new heroes and new films of existing heroes; legacy AUTO commands must be checked before execution.
-
-Optional artistic branch: [manually selected images → AI prompts → Grok videos](docs/GROK_QUEUE_RU.md).
-Use `run_grok_queue.bat <PROJECT>` with a project profile. Watercolors and generated
-clips can be edited into an artistic film manually; automatic input selection is not implemented.
+Для нового героя, нового TASK и новой версии фильма читайте одно
+[единое руководство](docs/VIDEO_WORKFLOW_FINAL_RU.md) от задания до закрытия.
+Готовый монтаж, производные, ART, видео из фото, SHORT, движение, переходы,
+цвет и экспорт представлены в нём как выбираемые опции. Для основного порядка
+не требуется переходить к старым workflow или персональным рецептам.
 
 Dev workspace for the Memory-to-Video_Agent source project.
 
@@ -21,29 +19,8 @@ Do **not** push this workspace root to `publication`. Use `main_project_publicat
 
 ## Current version
 
-- Workspace `VERSION`: **`2026.12.19.01`** ([`VERSION`](VERSION))
-- Release tag: **`v2026.12.19.01`**
-
-Latest practices: [workflow 2611](docs/VIDEO_WORKFLOW_2611_RU.md),
-[recent task lessons](docs/RECENT_TASK_LESSONS_RU.md),
-[universal image-to-video queue](docs/GROK_UNIVERSAL_PHOTO_VIDEO_RU.md), and
-[scoped recoverable closeout](docs/SCOPED_TASK_CLOSEOUT_RU.md).
-
-Short workflow option: [user-expanded master → shorter edit → creative finish](docs/USER_EXPANDED_MASTER_RU.md).
-Preserves the source format; no mandatory vertical SHORT or new media generation.
-
-Latest workflow: [user-assembled vertical sequence finishing](docs/USER_SEQUENCE_FINISH_RU.md),
-with external [TASK data storage](docs/FAMILY_STORAGE_RU.md), editable Motion,
-manual Premiere handoff and explicit native QA status.
-
-The new [joint creative review](docs/CREATIVE_FINISH_RU.md) plans Motion,
-transitions and color together, then reviews the complete film. Agent review
-packets and plan validation are available; native application requires adaptation
-to the supported executors and a real Premiere QA check.
-
-The optional [final film critic review](docs/FILM_CRITIC_RU.md) is enabled by
-default in that agent procedure: inspect the actual native result, correct once,
-recheck, then stop before the user adds music. Its report validator does not watch video.
+- Workspace `VERSION`: **`2026.12.19.02`** ([`VERSION`](VERSION))
+- Release tag: **`v2026.12.19.02`**
 
 ## Install this release on a laptop
 

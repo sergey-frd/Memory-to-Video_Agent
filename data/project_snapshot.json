@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T13:38:27+02:00",
+  "generated_at": "2026-12-19T14:22:16+02:00",
   "source_project": "img-style-ag_1",
   "source_workspace": "img-style-ag_1",
-  "publication_version": "2026.12.19.01",
-  "publication_git_tag": "v2026.12.19.01",
-  "publication_signature": "3aece5e4463e52afda2c3ce2f132b57679662bd0b5a8811f092f21412e14ed1f",
+  "publication_version": "2026.12.19.02",
+  "publication_git_tag": "v2026.12.19.02",
+  "publication_signature": "e0bcf310c0a7c779e5b21a925aba9a0bb46f2f33e7c830b8d38399b0bb839f2b",
   "counts": {
     "all_files": 624,
     "top_level_files": 245,
