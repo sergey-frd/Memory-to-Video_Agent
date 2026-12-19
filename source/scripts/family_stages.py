@@ -38,6 +38,8 @@ def preflight(task,cfg):
 
 def ask(task,cfg,name,payload,schema,instruction):
  from dotenv import load_dotenv
+ if cfg.get('classification_consent',{}).get('biography_and_intent_for_planning') and cfg.get('human_detail_txt'):
+  payload=dict(payload,hero_context=Path(cfg['human_detail_txt']).read_text(encoding='utf-8-sig'))
  fingerprint=hashlib.sha256(json.dumps([1,instruction,payload,schema,cfg['family_pipeline']['planner_model']],sort_keys=True,ensure_ascii=False).encode()).hexdigest()
  local=task/'pipeline/cache'/f'{name}_{fingerprint}.json'
  remote=Path(cfg['classify']['permanent_project_dir'])/'pipeline'/task.name/'cache'/local.name
@@ -62,7 +64,7 @@ def ask(task,cfg,name,payload,schema,instruction):
  validate_schema(answer,schema);return answer
 
 def catalog(bank):
- return [{k:m.get(k) for k in ['media_id','source_path','media_kind','scene','quality','usefulness','uncertainty','media_origin','art_type','source_family_id']} for m in bank['media']]
+ return [dict({k:m.get(k) for k in ['media_id','source_path','media_kind','scene','quality','usefulness','uncertainty','media_origin','art_type','source_family_id']},source_sha256=m.get('source_sha256') or (sha(Path(m['source_path'])) if m.get('source_path') and Path(m['source_path']).is_file() else None)) for m in bank['media']]
 
 def art_plan(task,cfg):
  target=task/'art_config.json'
@@ -130,7 +132,7 @@ def wide_plan(task,cfg):
  pointer=read(task/'classified_media_bank.json');verify({pointer['classification_path']:pointer['sha256']});bank=read(pointer['classification_path']);f=cfg['family_pipeline']
  choice=wide_decisions(task,cfg,bank)
 
- wc=dict(task_id=task.name,sequence_name=task.name+'_WIDE_MASTER_01',bank_sha256=pointer['sha256'],fps=25,width=3840,height=2160,chapters=choice['chapters'],art_seconds=f['art_seconds'],photo_seconds=f['photo_seconds'],audio_policy='source audio at normal speed; no added music')
+ wc=dict(task_id=task.name,sequence_name=cfg.get('sequences',{}).get('wide',{}).get('name',task.name+'_WIDE_MASTER_01'),bank_sha256=pointer['sha256'],fps=25,width=3840,height=2160,chapters=choice['chapters'],art_seconds=f['art_seconds'],photo_seconds=f['photo_seconds'],audio_policy='source audio at normal speed; no added music')
  plan=wide_build(bank,wc);plan['not_selected']=choice['exclusions'];wide_validate(plan);write_json(out,plan)
 
 def edit_plan(task,cfg,source,branch,decision_override=None):

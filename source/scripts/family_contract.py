@@ -91,6 +91,7 @@ def duration_bounds(cfg,branch):
  f=cfg['family_pipeline'];bounds=f[branch.lower()+'_target_range']
  if branch=='SHORT' and 'short_max_seconds' in f:return .04,f['short_max_seconds']
  if bounds is None:raise ValueError('USER_INPUT_REQUIRED: '+branch+' duration')
+ if branch=='MAIN' and f.get('main_minimum_is_guidance',False):return .04,bounds[1]
  return bounds
 def require_parent(source,branch):
  expected='WIDE' if branch=='FULL' else 'FULL'

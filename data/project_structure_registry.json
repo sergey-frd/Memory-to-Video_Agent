@@ -28,7 +28,11 @@
     "docs/FAMILY_STORAGE_RU.md",
     "docs/CREATIVE_FINISH_RU.md",
     "docs/FILM_CRITIC_RU.md",
-    "docs/USER_EDIT_TO_SHORT_RU.md"
+    "docs/USER_EDIT_TO_SHORT_RU.md",
+    "docs/RECENT_TASK_LESSONS_RU.md",
+    "docs/SCOPED_TASK_CLOSEOUT_RU.md",
+    "docs/VIDEO_WORKFLOW_2611_RU.md",
+    "docs/GROK_UNIVERSAL_PHOTO_VIDEO_RU.md"
   ],
   "core_invariants": [
     "GenerationConfig в config.py является единой точкой правды для generation-флагов.",

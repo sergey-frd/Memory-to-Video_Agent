@@ -1,5 +1,14 @@
 # Publishing Workflow
 
+## Release 2026.12.19.01
+
+Includes workflow 2611, derivative provenance and effect-reference lessons,
+the universal image-to-video queue, MAIN minimum guidance, consent-scoped
+biography context, source hashes and configurable WIDE naming. Documents
+native rebuild handoff and canonical-path closeout. Completed private jobs,
+their recovery evidence and source-capable review frames stay outside the
+public distribution. Closing a task by user decision does not imply native QA.
+
 ## Release 2026.10.19.01
 
 Restructures the workflow, records explicit ChatGPT ART / Grok web authorization, sparse editable motion, Transform inventory and expressive transition requirements. Historical commands remain reference only. This documentation release does not claim new runtime guards or native effect QA. Private cleanup/recovery evidence and family media remain outside Git and the public bundle.

@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 
 EXCLUDED_DIR_NAMES = {
+    ".tools",
     ".browser-profile",
     ".codex",
     ".agents",
@@ -92,6 +93,10 @@ PUBLISHED_SOURCE_SUFFIXES = {
 TEXT_READ_ENCODINGS = ("utf-8", "utf-8-sig", "cp1251")
 
 DOC_TARGETS = {
+    "docs/RECENT_TASK_LESSONS_RU.md": "docs/RECENT_TASK_LESSONS_RU.md",
+    "docs/SCOPED_TASK_CLOSEOUT_RU.md": "docs/SCOPED_TASK_CLOSEOUT_RU.md",
+    "docs/VIDEO_WORKFLOW_2611_RU.md": "docs/VIDEO_WORKFLOW_2611_RU.md",
+    "docs/GROK_UNIVERSAL_PHOTO_VIDEO_RU.md": "docs/GROK_UNIVERSAL_PHOTO_VIDEO_RU.md",
     "docs/USER_EXPANDED_MASTER_RU.md": "docs/USER_EXPANDED_MASTER_RU.md",
     "docs/USER_EDIT_TO_SHORT_RU.md": "docs/USER_EDIT_TO_SHORT_RU.md",
     "docs/FILM_CRITIC_RU.md": "docs/FILM_CRITIC_RU.md",
@@ -205,7 +210,11 @@ def _is_excluded_file_name(filename: str) -> bool:
     if filename == ".env.template":
         return False
     name = filename.casefold()
-    if any(hero in name for hero in ('bm26','ben26','max26','arkady26','katya26')):
+    if any(hero in name for hero in ('bm26','ben26','max26','arkady26','katya26',
+            'elki26','krist26','linda26','nat26','maria26','borisfm','alla_bd26',
+            'allabd26','matvey27','mia26','ostin26','lili26')):
+        return True
+    if name == 'closeout_completed_20261123.py':
         return True
     # Personal completed-job instructions and launchers stay local.
     if "romann26" in name or name.startswith("romann26_"):

@@ -21,8 +21,13 @@ Do **not** push this workspace root to `publication`. Use `main_project_publicat
 
 ## Current version
 
-- Workspace `VERSION`: **`2026.10.19.01`** ([`VERSION`](VERSION))
-- Release tag: **`v2026.10.19.01`**
+- Workspace `VERSION`: **`2026.12.19.01`** ([`VERSION`](VERSION))
+- Release tag: **`v2026.12.19.01`**
+
+Latest practices: [workflow 2611](docs/VIDEO_WORKFLOW_2611_RU.md),
+[recent task lessons](docs/RECENT_TASK_LESSONS_RU.md),
+[universal image-to-video queue](docs/GROK_UNIVERSAL_PHOTO_VIDEO_RU.md), and
+[scoped recoverable closeout](docs/SCOPED_TASK_CLOSEOUT_RU.md).
 
 Short workflow option: [user-expanded master → shorter edit → creative finish](docs/USER_EXPANDED_MASTER_RU.md).
 Preserves the source format; no mandatory vertical SHORT or new media generation.

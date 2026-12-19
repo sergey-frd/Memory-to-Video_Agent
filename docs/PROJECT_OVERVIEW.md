@@ -2,16 +2,16 @@
 
 This document is generated from the source project and is intended for the external project-information repository.
 
-- Generated at: `2026-11-17T04:21:56+02:00`
-- Source project: `closeout_release_public2_src`
+- Generated at: `2026-12-19T13:38:27+02:00`
+- Source project: `img-style-ag_1`
 
 ## Snapshot
 
-- Files scanned: `617`
-- Python files: `296`
-- Test files: `87`
+- Files scanned: `624`
+- Python files: `299`
+- Test files: `89`
 - Config JSON files: `24`
-- Markdown docs: `52`
+- Markdown docs: `56`
 - Entry points: `49`
 - API modules: `17`
 - Utils modules: `54`

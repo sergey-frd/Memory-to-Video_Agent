@@ -20,3 +20,15 @@ def test_family_runtime_and_private_recipes_stay_local():
     for relative in ['scripts/run_grok_queue.py', 'config_grok_queue.example.json',
                      'config_grok_delivery.example.json', 'docs/GROK_QUEUE_RU.md']:
         assert _is_publishable_source_file(root / relative, root)
+
+
+def test_recent_task_adapters_and_local_tools_are_excluded():
+    root = Path('.').resolve()
+    for relative in ['tools/borisfm_art_register.py', 'tools/alla_bd26_structure.py',
+                     'tools/matvey27_2611_derivatives.py', 'tools/nat26_2611_build.py',
+                     'tools/lili26_editorial.py', 'scripts/borisfm_rebuild_native.jsx',
+                     'tools/closeout_completed_20261123.py', '.tools/helper/runner.py']:
+        assert not _is_publishable_source_file(root / relative, root)
+    for relative in ['tools/scoped_task_closeout.py', 'docs/RECENT_TASK_LESSONS_RU.md',
+                     'docs/VIDEO_WORKFLOW_2611_RU.md', 'docs/SCOPED_TASK_CLOSEOUT_RU.md']:
+        assert _is_publishable_source_file(root / relative, root)
